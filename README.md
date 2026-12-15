@@ -6,7 +6,17 @@ Percorra a Avenida Atlântica, entre nas oito lojas e conheça os projetos de Ia
 
 ## Como jogar
 
-Use um computador com teclado, mouse e WebGL.
+Abra em um navegador com WebGL. Você pode jogar no celular, tablet ou computador.
+
+### Celular e tablet
+
+- Arraste o analógico do lado esquerdo para caminhar. Segure **Correr** e deslize no cenário para mudar a direção da câmera.
+- Toque em **Lojas** para ir até uma vitrine e em **Abrir** para visitar o projeto.
+- Perto de um carro, toque em **Entrar**. Use o analógico para virar e os pedais para acelerar, frear ou dar ré. Em baixa velocidade, toque em **Sair**.
+- Toque em **Ⅱ** para iniciar a fuga, controlar o som ou alternar entre os gráficos automáticos e o modo leve.
+- Para ampliar o campo de visão, gire o aparelho. A opção de tela cheia depende do navegador.
+
+### Teclado e mouse
 
 | Tecla | Ação |
 | --- | --- |
@@ -19,7 +29,7 @@ Use um computador com teclado, mouse e WebGL.
 | H | Ver controles ou iniciar a missão de fuga |
 | M | Ativar ou silenciar o som |
 
-O jogo salva as visitas no próprio navegador. Na tela de toque, o guia permite escolher uma loja e abrir o projeto. Para circular livremente pela cidade, use teclado e mouse.
+O jogo salva as visitas no próprio navegador.
 
 ## Publicação
 
