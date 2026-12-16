@@ -34,3 +34,7 @@ O jogo salva as visitas no próprio navegador.
 ## Publicação
 
 O arquivo `index.html` inclui o jogo em Three.js, os 25 modelos GLB gerados com Blender e a licença do Three.js. As texturas e o áudio são gerados em código. A cidade pode ser aberta localmente e os links das lojas exigem acesso à internet.
+
+## Visitas e desempenho
+
+As visitas às vitrines ficam salvas no navegador que abriu o jogo. A lista não é compartilhada entre dispositivos e não representa uma contagem de visitantes do site. Se a cidade ficar lenta no celular, pause em **Ⅱ**, selecione o modo leve e retome antes de testar novamente.
