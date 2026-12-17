@@ -34,7 +34,7 @@ O jogo salva as visitas no próprio navegador.
 
 ## Trajes e habilidades
 
-Na exploração livre, a pé, escolha um traje com **1–4** ou em **Pausa → Traje**. Use **Q** no teclado ou o botão de habilidade no celular.
+Na exploração livre, a pé, clique ou toque diretamente em **Salto**, **Impulso**, **Força** ou **Voo**. O botão veste o traje correspondente e ativa a habilidade. **1–4** escolhe o traje e **Q** usa a habilidade no teclado. Se o mouse estiver preso à câmera, **Tab** libera o cursor. Para usar Força, chegue perto de um carro parado que tenha espaço para se mover.
 
 | Traje | Habilidade |
 | --- | --- |
