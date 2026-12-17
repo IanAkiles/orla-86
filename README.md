@@ -2,7 +2,7 @@
 
 [Jogar no navegador](https://ianakiles.github.io/orla-86/) · [Portfólio de Ian Akiles](https://ianakiles.com.br/)
 
-Percorra a Avenida Atlântica, entre nas oito lojas e conheça os projetos de Ian Akiles. Cada vitrine leva a um site que abre em outra guia. Ao voltar, o personagem continua na mesma calçada.
+Percorra a Avenida Atlântica, entre nas oito lojas e conheça os projetos de Ian Akiles. Cada vitrine leva a um site que abre em outra guia. Ao voltar, o personagem continua na mesma calçada. Na primeira visita, **Ir à primeira vitrine** leva direto à entrada de uma loja. O menu **Lojas** explica o que fazer em cada projeto. Se o 3D não iniciar, a tela oferece **Tentar novamente** e um link de volta aos projetos.
 
 ## Como jogar
 
