@@ -13,7 +13,7 @@ Abra em um navegador com WebGL. Você pode jogar no celular, tablet ou computado
 - Arraste o analógico do lado esquerdo para caminhar. Segure **Correr** e deslize no cenário para mudar a direção da câmera.
 - Toque em **Lojas** para ir até uma vitrine e em **Abrir** para visitar o projeto.
 - Perto de um carro, toque em **Entrar**. Use o analógico para virar e os pedais para acelerar, frear ou dar ré. Em baixa velocidade, toque em **Sair**.
-- Toque em **Ⅱ** para iniciar a fuga, controlar o som ou alternar entre os gráficos automáticos e o modo leve.
+- Toque em **Ⅱ** para iniciar a fuga, controlar o som ou ativar o modo leve.
 - Para ampliar o campo de visão, gire o aparelho. A opção de tela cheia depende do navegador.
 
 ### Teclado e mouse
@@ -28,6 +28,7 @@ Abra em um navegador com WebGL. Você pode jogar no celular, tablet ou computado
 | Espaço | Frear |
 | H | Ver controles ou iniciar a missão de fuga |
 | M | Ativar ou silenciar o som |
+| G | Alternar entre gráficos automáticos e modo leve |
 
 O jogo salva as visitas no próprio navegador.
 
@@ -37,4 +38,4 @@ O arquivo `index.html` inclui o jogo em Three.js, os 25 modelos GLB gerados com 
 
 ## Visitas e desempenho
 
-As visitas às vitrines ficam salvas no navegador que abriu o jogo. A lista não é compartilhada entre dispositivos e não representa uma contagem de visitantes do site. Se a cidade ficar lenta no celular, pause em **Ⅱ**, selecione o modo leve e retome antes de testar novamente.
+As visitas às vitrines ficam salvas no navegador que abriu o jogo. A lista não é compartilhada entre dispositivos e não representa uma contagem de visitantes do site. Se a cidade ficar lenta, abra a pausa (**Ⅱ** no celular ou **Esc** no teclado) e selecione **Ativar modo leve**. O jogo reduz a resolução do 3D, mas não altera as lojas nem os controles. A opção fica salva neste navegador; volte ao menu para retornar ao Auto. No guia **Lojas**, use **Tab** para navegar, **Enter** para selecionar e **Esc** para fechar.
