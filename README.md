@@ -32,6 +32,19 @@ Abra em um navegador com WebGL. Você pode jogar no celular, tablet ou computado
 
 O jogo salva as visitas no próprio navegador.
 
+## Trajes e habilidades
+
+Na exploração livre, a pé, escolha um traje com **1–4** ou em **Pausa → Traje**. Use **Q** no teclado ou o botão de habilidade no celular.
+
+| Traje | Habilidade |
+| --- | --- |
+| Orla | Salto curto |
+| Fio Veloz | Arrancada na direção da câmera |
+| Titã | Empurra um carro parado a curta distância, se houver espaço |
+| Vento | Voo baixo por alguns segundos, com movimento direcional |
+
+Os trajes reutilizam o personagem original; não carregam modelos, texturas ou efeitos extras. As habilidades não ficam disponíveis durante a fuga nem dentro de um carro.
+
 ## Publicação
 
 O arquivo `index.html` inclui o jogo em Three.js, os 25 modelos GLB gerados com Blender e a licença do Three.js. As texturas e o áudio são gerados em código. A cidade pode ser aberta localmente e os links das lojas exigem acesso à internet.
